@@ -1,0 +1,8 @@
+# temporários e cache (a resposta do ElevenLabs é grande e pode ser gerada de novo)
+_tts_*.json
+_video_mudo.mp4
+__pycache__/
+*.pyc
+# nunca versionar chaves
+.env
+*.key
